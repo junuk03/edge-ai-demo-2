@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>엣지 컴퓨팅 데모 – 로컬 객체 인식</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>엣지 컴퓨팅 데모 – On-device AI</h1>
+  <p id="status">준비 중...</p>
+
+  <div id="container">
+    <video id="webcam" autoplay playsinline muted></video>
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <div id="ui">
+    <button id="startBtn">시작</button>
+    <button id="stopBtn">정지</button>
+    <label>감도 <span id="scoreText">0.50</span></label>
+    <input id="score" type="range" min="0" max="1" step="0.01" value="0.5" />
+    <div>FPS: <span id="fps">0</span></div>
+  </div>
+
+  <!-- TensorFlow.js 및 coco-ssd 모델 (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.2/dist/coco-ssd.min.js"></script>
+
+  <!-- 로컬 스크립트 (다음 항목의 script.js로 저장) -->
+  <script src="script.js"></script>
+</body>
+</html>

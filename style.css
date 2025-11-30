@@ -1,0 +1,28 @@
+body {
+  background: #121212;
+  color: #eee;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+#container {
+  position: relative;
+  display: inline-block;
+}
+
+#webcam, #canvas {
+  width: 640px;
+  height: 480px;
+  border-radius: 10px;
+  background: black;
+}
+
+#canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#ui {
+  margin-top: 12px;
+}
